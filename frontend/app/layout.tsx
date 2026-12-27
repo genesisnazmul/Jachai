@@ -15,7 +15,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Reviewness — Buy with confidence',
+  title: 'Jachai — Buy with confidence',
   description:
     'Honest product reviews from real people to help you decide what is truly worth buying.',
 };
@@ -28,7 +28,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      data-theme="reviewness"
+      data-theme="jachai"
       className={`${spaceGrotesk.variable} ${inter.variable}`}
     >
       <body>{children}</body>

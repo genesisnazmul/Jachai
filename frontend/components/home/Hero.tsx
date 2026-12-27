@@ -13,7 +13,7 @@ export function Hero() {
             Buy with confidence, backed by real reviews.
           </h1>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-secondary">
-            Reviewness brings honest product experiences into one trustworthy place,
+            Jachai brings honest product experiences into one trustworthy place,
             so you can decide what is truly worth buying.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
@@ -28,7 +28,7 @@ export function Hero() {
               excitement wears off.&rdquo;
             </p>
             <p className="mt-4 text-secondary">
-              The kind of perspective Reviewness is built for.
+              The kind of perspective Jachai is built for.
             </p>
           </div>
         </div>

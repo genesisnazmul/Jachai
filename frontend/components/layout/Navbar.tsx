@@ -33,7 +33,7 @@ export function Navbar() {
           href="/"
           className="font-[family-name:var(--font-heading)] text-2xl font-bold"
         >
-          Reviewness<span className="text-accent">.</span>
+          Jachai<span className="text-accent">.</span>
         </Link>
 
         {/* Right side — depends on auth state */}

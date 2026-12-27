@@ -13,14 +13,14 @@ export class MailService {
     ): Promise<void> {
         await this.mailerService.sendMail({
             to: email,
-            subject: 'Welcome to Reviewness',
+            subject: 'Welcome to Jachai',
             html: `
-        <h2>Welcome to Reviewness, ${name}!</h2>
+        <h2>Welcome to Jachai, ${name}!</h2>
 
         <p>Your account has been created successfully.</p>
 
         <p>
-          Thank you for joining Reviewness.
+          Thank you for joining Jachai.
         </p>
 
         <p>
@@ -30,7 +30,7 @@ export class MailService {
         <br>
 
         <p>Regards,</p>
-        <p><strong>Reviewness Team</strong></p>
+        <p><strong>Jachai Team</strong></p>
       `,
         });
     }

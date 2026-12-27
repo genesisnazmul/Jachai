@@ -73,7 +73,7 @@ export default function AdminRegisterPage() {
           <h1 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-neutral">
             Sign up as an Admin
           </h1>
-          <p className="mt-2 text-secondary">Manage the Reviewness platform.</p>
+          <p className="mt-2 text-secondary">Manage the Jachai platform.</p>
 
           {success ? (
             <div className="mt-6 rounded-lg bg-success/10 px-4 py-3 text-success">

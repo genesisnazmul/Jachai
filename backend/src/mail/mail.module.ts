@@ -30,7 +30,7 @@ import { MailService } from './mail.service.js';
         },
 
         defaults: {
-          from: `"Reviewness" <${configService.get<string>(
+          from: `"Jachai" <${configService.get<string>(
             'MAIL_USER',
           )}>`,
         },
