@@ -53,8 +53,8 @@ export default function NewReviewPage() {
       return;
     }
     const text = caption.trim();
-    if (text.length < 5 || text.length > 500) {
-      toast('error', 'Review text must be between 5 and 500 characters.');
+    if (text.length < 5 || text.length > 255) {
+      toast('error', 'Review text must be between 5 and 255 characters.');
       return;
     }
     const auth = getAuth();
@@ -133,7 +133,7 @@ export default function NewReviewPage() {
             <StarInput value={rating} onChange={setRating} />
           </Field>
 
-          <Field label="Your review" hint={`${caption.trim().length}/500 characters (minimum 5)`}>
+          <Field label="Your review" hint={`${caption.trim().length}/255 characters (minimum 5)`}>
             <textarea
               value={caption}
               onChange={(e) => setCaption(e.target.value)}

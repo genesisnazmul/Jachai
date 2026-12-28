@@ -11,6 +11,7 @@ import {
 import type { Product } from '../product/product.entity.js';
 import type { Relation } from 'typeorm';
 import { Industry } from '../industry/industry.entity.js';
+import { Exclude } from 'class-transformer';
 
 @Entity('companies')
 export class Company {
@@ -23,6 +24,7 @@ export class Company {
   @Column({ unique: true, length: 100 })
   email: string;
 
+  @Exclude({ toPlainOnly: true })
   @Column({ length: 255 })
   password: string;
 

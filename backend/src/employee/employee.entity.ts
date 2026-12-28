@@ -8,6 +8,7 @@ import {
   JoinColumn,
 } from 'typeorm';
 import type { Admin } from '../admin/entities/admin.entity.js';
+import { Exclude } from 'class-transformer';
 
 export enum EmployeeStatus {
   PENDING = 'PENDING',
@@ -26,6 +27,7 @@ export class Employee {
   @Column({ unique: true })
   email: string;
 
+  @Exclude({ toPlainOnly: true })
   @Column()
   password: string;
 

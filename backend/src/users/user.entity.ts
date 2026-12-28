@@ -8,6 +8,7 @@ import {
   UpdateDateColumn,
 } from 'typeorm';
 import { Post } from '../post/post.entity.js';
+import { Exclude } from 'class-transformer';
 
 @Entity()
 export class User {
@@ -30,6 +31,7 @@ export class User {
   })
   email: string;
 
+  @Exclude({ toPlainOnly: true })
   @Column({
     type: 'varchar',
     length: 100,
