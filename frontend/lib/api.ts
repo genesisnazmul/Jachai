@@ -148,3 +148,4 @@ export async function getUsers(): Promise<AppUser[]> {
   const res = await api.get('/users');
   return res.data;
 }
+export default api;
